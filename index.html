@@ -1,0 +1,86 @@
+<div id="app">
+
+  <!-- DRAW SCENE -->
+  <section id="drawScene" class="scene active">
+
+    <div class="draw-container">
+
+      <canvas id="drawCanvas"></canvas>
+
+      <div class="draw-actions">
+        <button id="clearBtn">모두 지우기</button>
+        <button id="nextBtn">다음으로</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- MAIN SCENE -->
+  <section id="mainScene" class="scene">
+
+    <!-- 스티커/사진 영역 -->
+    <div id="topArea"></div>
+
+    <!-- 말풍선 -->
+ <div id="speechBubble" class="speech">
+  안녕
+</div>
+    <!-- 캐릭터 -->
+    <div id="characterWrap">
+      <img id="characterImage" />
+    </div>
+
+    <!-- 클릭 버튼 -->
+    <button id="clickBtn" class="click-button">
+      Tap
+    </button>
+
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal">
+
+    <div class="modal-inner">
+
+      <div id="modalVisual"></div>
+
+      <h2 id="modalTitle"></h2>
+
+      <p id="modalDesc"></p>
+
+      <div class="modal-buttons">
+
+        <button id="closeModal">
+          닫기
+        </button>
+
+        <button id="showBtn">
+          아래로 버리기
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ENDING -->
+  <section id="endingScene">
+
+    <div class="ending-wrap">
+
+      <div class="ending-title">
+        니코틴 알고리즘에서<br>
+        로그아웃하세요
+      </div>
+
+      <div class="ending-sub">
+        금연 캠페인 체험이 종료되었습니다.
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
